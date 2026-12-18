@@ -17,11 +17,16 @@ QtObject {
     readonly property color error: "#f85149"
     readonly property color danger: "#f85149"
     readonly property color dangerSubtle: "#2d1615"
+    readonly property color accentSubtle: "#252a16"
     readonly property color trackMuted: "#31372c"
     readonly property color handleSurface: "#21251e"
     readonly property color handlePressed: "#2a3026"
     readonly property color tableHeader: "#21251e"
     readonly property color tableRow: "#131611"
+    readonly property color info: "#38bdf8"
+    readonly property color infoSurface: "#141e24"
+    readonly property color infoBackground: "#0d1419"
+    readonly property color infoBorder: "#264659"
 
     readonly property int spacing: 12
     readonly property int spacingSmall: 5

@@ -9,12 +9,20 @@ Pane {
     default property alias content: layout.data
     property int cardPadding: Theme.padding
     property bool alertActive: false
+    property color surfaceColor: Theme.surface
+    property color accentBorderColor: "transparent"
 
     padding: cardPadding
 
     onAlertActiveChanged: {
         if (!alertActive) {
-            cardBackground.color = Theme.surface
+            cardBackground.color = root.surfaceColor
+        }
+    }
+
+    onSurfaceColorChanged: {
+        if (!alertActive) {
+            cardBackground.color = root.surfaceColor
         }
     }
 
@@ -33,9 +41,9 @@ Pane {
             id: cardBackground
             anchors.fill: parent
             radius: Theme.radius
-            color: Theme.surface
-            border.width: root.alertActive ? 2 : 0
-            border.color: Theme.error
+            color: root.surfaceColor
+            border.width: root.alertActive ? 2 : (!Qt.colorEqual(root.accentBorderColor, "transparent") ? Theme.borderWidth : 0)
+            border.color: root.alertActive ? Theme.error : root.accentBorderColor
 
             SequentialAnimation {
                 running: root.alertActive
@@ -44,7 +52,7 @@ Pane {
                 ColorAnimation {
                     target: cardBackground
                     property: "color"
-                    to: Qt.tint(Theme.surface, Qt.rgba(Theme.error.r, Theme.error.g, Theme.error.b, 0.35))
+                    to: Qt.tint(root.surfaceColor, Qt.rgba(Theme.error.r, Theme.error.g, Theme.error.b, 0.35))
                     duration: 900
                     easing.type: Easing.InOutSine
                 }
@@ -52,7 +60,7 @@ Pane {
                 ColorAnimation {
                     target: cardBackground
                     property: "color"
-                    to: Theme.surface
+                    to: root.surfaceColor
                     duration: 900
                     easing.type: Easing.InOutSine
                 }
