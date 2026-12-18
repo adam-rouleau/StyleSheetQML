@@ -17,6 +17,7 @@
         <file>style/StyledGroupBox.qml</file>
         <file>style/StyledPopup.qml</file>
         <file>style/StyledProgressBar.qml</file>
+        <file>style/StyledScrollBar.qml</file>
         <file>style/StyledSlider.qml</file>
         <file>style/StyledSpinBox.qml</file>
         <file>style/StyledSwitch.qml</file>

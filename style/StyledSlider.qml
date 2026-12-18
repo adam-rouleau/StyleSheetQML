@@ -4,6 +4,11 @@ import "."
 
 Slider {
     id: control
+    opacity: control.enabled ? 1.0 : 0.4
+
+    HoverHandler {
+        cursorShape: control.enabled ? Qt.PointingHandCursor : Qt.ArrowCursor
+    }
 
     background: Rectangle {
         x: control.leftPadding
@@ -18,8 +23,12 @@ Slider {
         Rectangle {
             width: control.visualPosition * parent.width
             height: parent.height
-            color: Theme.ok
+            color: control.pressed ? Theme.okDark : Theme.ok
             radius: Theme.tinyRadius
+
+            Behavior on color {
+                ColorAnimation { duration: Theme.animFast }
+            }
         }
     }
 
@@ -29,7 +38,27 @@ Slider {
         implicitWidth: Theme.sliderHandleSize
         implicitHeight: Theme.sliderHandleSize
         radius: Theme.sliderHandleSize / 2
-        color: control.pressed ? Theme.handlePressed : Theme.handleSurface
-        border.color: Theme.trackMuted
+        color: control.pressed
+               ? Theme.handlePressed
+               : (control.hovered && control.enabled ? Theme.surfaceHover : Theme.handleSurface)
+        border.color: control.visualFocus
+                      ? Theme.mainColor
+                      : (control.hovered || control.pressed ? Theme.borderHover : Theme.trackMuted)
+        scale: (control.pressed || (control.hovered && control.enabled)) ? 1.08 : 1.0
+
+        Behavior on color {
+            ColorAnimation { duration: Theme.animFast }
+        }
+
+        Behavior on border.color {
+            ColorAnimation { duration: Theme.animFast }
+        }
+
+        Behavior on scale {
+            NumberAnimation {
+                duration: Theme.animFast
+                easing.type: Easing.OutCubic
+            }
+        }
     }
 }

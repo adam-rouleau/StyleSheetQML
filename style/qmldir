@@ -15,6 +15,7 @@ StyledButton 1.0 StyledButton.qml
 StyledGroupBox 1.0 StyledGroupBox.qml
 StyledPopup 1.0 StyledPopup.qml
 StyledProgressBar 1.0 StyledProgressBar.qml
+StyledScrollBar 1.0 StyledScrollBar.qml
 StyledSlider 1.0 StyledSlider.qml
 StyledSpinBox 1.0 StyledSpinBox.qml
 StyledSwitch 1.0 StyledSwitch.qml

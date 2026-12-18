@@ -3,6 +3,7 @@ set_source_files_properties(Theme.qml PROPERTIES
 )
 
 qt_add_library(qml_style STATIC)
+set_target_properties(qml_style PROPERTIES AUTOMOC ON)
 
 qt_add_qml_module(qml_style
     URI style
@@ -25,6 +26,7 @@ qt_add_qml_module(qml_style
         StyledGroupBox.qml
         StyledPopup.qml
         StyledProgressBar.qml
+        StyledScrollBar.qml
         StyledSlider.qml
         StyledSpinBox.qml
         StyledSwitch.qml

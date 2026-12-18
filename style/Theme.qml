@@ -5,15 +5,18 @@ QtObject {
     readonly property color mainColor: "#ddff00"
     readonly property color background: "#0e100d"
     readonly property color surface: "#171a15"
+    readonly property color surfaceHover: "#1f241c"
     readonly property color textPrimary: "#f1f4ec"
     readonly property color textMuted: "#9da695"
     readonly property color textOnAccent: "#11140d"
     readonly property color border: "#31372c"
+    readonly property color borderHover: "#454e3e"
     readonly property color shadow: "#80000000"
     readonly property color ok: "#4ade80"
     readonly property color okDark: "#22c55e"
     readonly property color error: "#f85149"
     readonly property color danger: "#f85149"
+    readonly property color dangerSubtle: "#2d1615"
     readonly property color trackMuted: "#31372c"
     readonly property color handleSurface: "#21251e"
     readonly property color handlePressed: "#2a3026"
@@ -49,6 +52,8 @@ QtObject {
     readonly property int iconSize: 40
     readonly property int shadowOffset: 2
     readonly property int shadowBlur: 10
+    readonly property int animFast: 120
+    readonly property int animNormal: 200
 
     readonly property int titleSize: 20
     readonly property int headerSize: 17
