@@ -1,0 +1,29 @@
+# Build artifacts
+build/
+*build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile*
+
+# CMake / IDE generated files
+CMakeUserPresets.json
+compile_commands.json
+.cache/
+
+# Qt / QML cache
+*.qmlc
+*.jsc
+*_qmlcache.qrc
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+
+# Editors & IDEs
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.user
+*.user.*
+*creator.user*
+.vs/

@@ -1,0 +1,26 @@
+<RCC>
+    <qresource prefix="/qt/qml">
+        <file>style/qmldir</file>
+        <file>style/Theme.qml</file>
+        <file>style/Card.qml</file>
+        <file>style/CardHeader.qml</file>
+        <file>style/MetricLabel.qml</file>
+        <file>style/MetricValue.qml</file>
+        <file>style/PageContainer.qml</file>
+        <file>style/SpacedCol.qml</file>
+        <file>style/SpacedRow.qml</file>
+        <file>style/SpacedTabButton.qml</file>
+        <file>style/SpacedToolBar.qml</file>
+        <file>style/SpacedToolButton.qml</file>
+        <file>style/StatusCheckBox.qml</file>
+        <file>style/StyledButton.qml</file>
+        <file>style/StyledGroupBox.qml</file>
+        <file>style/StyledPopup.qml</file>
+        <file>style/StyledProgressBar.qml</file>
+        <file>style/StyledSlider.qml</file>
+        <file>style/StyledSpinBox.qml</file>
+        <file>style/StyledSwitch.qml</file>
+        <file>style/StyledTabBar.qml</file>
+        <file>style/SubtitleText.qml</file>
+    </qresource>
+</RCC>
